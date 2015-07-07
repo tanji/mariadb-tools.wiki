@@ -11,6 +11,6 @@
 * Reintroduce Old master after failover if OLD master gtid = New Master GTID during Failover (svar)
 * Interactive mode ask for failover when master ping failed Yes/No/Report all level (svar)
 * Interactive mode report all nodes status after failover (svar)    
-   
+* Using thread_handling=pool-of-threads and extra port for command and monitoring. 
   
   
