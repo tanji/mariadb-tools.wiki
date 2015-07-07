@@ -1,4 +1,8 @@
-
+* Master Monitoring   
+  -failover=monitor|check|force   
+    monitor: wait until master failure  
+    check: return false if master alive  
+    force: failover when master still alive   
 * Send email in monitor mode when something fails (svar)  
    -monitor_trigger_action=mail|failover|both 
 * Monitor failure detection (svar)  
