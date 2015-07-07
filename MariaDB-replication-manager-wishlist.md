@@ -1,7 +1,7 @@
 
 * Send email in monitor mode when something fails (svar)  
    -monitor_trigger_action=mail|failover|both 
-* Monitor failure detection (svar)
+* Monitor failure detection (svar) 
    -monitor_trigger_level=icmp|connect|select|write default connect 
 * Log current GTID on new master when failover (svar)
 * Reintroduce Old master after failover if OLD master gtid = New Master GTID during Failover (svar)
